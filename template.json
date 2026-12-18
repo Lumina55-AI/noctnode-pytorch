@@ -1,0 +1,23 @@
+{
+  "name": "PyTorch",
+  "description": "Train models and run inference with PyTorch, torchvision and CUDA.",
+  "icon": "pytorch",
+  "kind": "gpu",
+  "check": "pytorch",
+  "versions": [
+    {
+      "tag": "2.15.0-py312-cuda13.2-ubuntu24.04-r2",
+      "cuda": "13.2",
+      "min_driver_branch": 595,
+      "compute_capabilities": [
+        "8.0",
+        "8.6",
+        "8.9",
+        "9.0",
+        "10.0",
+        "10.3",
+        "12.0"
+      ]
+    }
+  ]
+}
