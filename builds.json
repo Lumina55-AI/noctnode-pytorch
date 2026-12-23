@@ -1,0 +1,12 @@
+[
+  {
+    "tag": "2.15.0-py312-cuda13.2-ubuntu24.04-r3",
+    "dockerfile": "Dockerfile",
+    "context": "."
+  },
+  {
+    "tag": "2.11.0-py312-cuda12.8-ubuntu24.04-r1",
+    "dockerfile": "variants/cuda12.8/Dockerfile",
+    "context": "."
+  }
+]
