@@ -1,4 +1,4 @@
-FROM ghcr.io/lumina55-ai/noctnode-cuda:13.2.1-py312-ubuntu24.04-r3
+FROM ghcr.io/lumina55-ai/noctnode-cuda:13.2.1-py312-ubuntu24.04-r4
 
 RUN pip install --break-system-packages --no-cache-dir --root-user-action=ignore \
       torch==2.15.0 torchvision==0.29.2 \

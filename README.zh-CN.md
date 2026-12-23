@@ -8,8 +8,8 @@
 
 | 镜像版本 | 深度学习框架 | CUDA Toolkit（含 `nvcc`） | 最低驱动 |
 | --- | --- | --- | --- |
-| `2.15.0-py312-cuda13.2-ubuntu24.04-r3` | PyTorch 2.15.0 · torchvision 0.29.2 | 完整 CUDA Toolkit 13.2.1（含 `nvcc`） | NVIDIA R595+（推荐） |
-| `2.11.0-py312-cuda12.8-ubuntu24.04-r1` | PyTorch 2.11.0 · torchvision 0.26.0 | 完整 CUDA Toolkit 12.8.2（含 `nvcc`） | NVIDIA R570+ |
+| `2.15.0-py312-cuda13.2-ubuntu24.04-r4` | PyTorch 2.15.0 · torchvision 0.29.2 | 完整 CUDA Toolkit 13.2.1（含 `nvcc`） | NVIDIA R595+（推荐） |
+| `2.11.0-py312-cuda12.8-ubuntu24.04-r2` | PyTorch 2.11.0 · torchvision 0.26.0 | 完整 CUDA Toolkit 12.8.2（含 `nvcc`） | NVIDIA R570+ |
 
 两个版本均基于 Ubuntu 24.04（x86-64）和 Python 3.12，包含位于 `/usr/local/cuda/bin` 的**完整 CUDA Toolkit 与 `nvcc`**、GCC/G++、Git、`curl`、`wget`、Vim、nano、`tmux`、`jq`、`htop`、`nvtop` 及常用网络与 DNS 工具。数据集和模型权重需自备；PyTorch Hub 默认复用数据盘上的 `~/.cache/torch` 缓存。
 

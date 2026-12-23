@@ -1,4 +1,4 @@
-FROM ghcr.io/lumina55-ai/noctnode-cuda:12.8.2-py312-ubuntu24.04-r1
+FROM ghcr.io/lumina55-ai/noctnode-cuda:12.8.2-py312-ubuntu24.04-r2
 
 RUN pip install --break-system-packages --no-cache-dir --root-user-action=ignore \
       --index-url https://download.pytorch.org/whl/cu128 \

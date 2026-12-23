@@ -8,8 +8,8 @@
 
 | Version | Framework | CUDA Toolkit (`nvcc`) | Min Driver |
 | --- | --- | --- | --- |
-| `2.15.0-py312-cuda13.2-ubuntu24.04-r3` | PyTorch 2.15.0 · torchvision 0.29.2 | Full CUDA Toolkit 13.2.1 (`nvcc`) | R595+ (recommended) |
-| `2.11.0-py312-cuda12.8-ubuntu24.04-r1` | PyTorch 2.11.0 · torchvision 0.26.0 | Full CUDA Toolkit 12.8.2 (`nvcc`) | R570+ |
+| `2.15.0-py312-cuda13.2-ubuntu24.04-r4` | PyTorch 2.15.0 · torchvision 0.29.2 | Full CUDA Toolkit 13.2.1 (`nvcc`) | R595+ (recommended) |
+| `2.11.0-py312-cuda12.8-ubuntu24.04-r2` | PyTorch 2.11.0 · torchvision 0.26.0 | Full CUDA Toolkit 12.8.2 (`nvcc`) | R570+ |
 
 Both versions run on Ubuntu 24.04 (x86-64) with Python 3.12, the **full CUDA Toolkit and `nvcc`** (`/usr/local/cuda/bin`), GCC/G++, Git, `curl`, `wget`, Vim, nano, `tmux`, `jq`, `htop`, `nvtop`, and network/DNS utilities. Bring your own datasets and model weights. PyTorch Hub caches reuse `~/.cache/torch` under `/home/work`.
 
