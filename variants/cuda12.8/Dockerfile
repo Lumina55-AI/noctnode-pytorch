@@ -6,6 +6,7 @@ RUN pip install --break-system-packages --no-cache-dir --root-user-action=ignore
  && test -f /usr/lib/python3.12/EXTERNALLY-MANAGED \
  && python -c 'import torch; \
 assert torch.version.cuda == "12.8", torch.version.cuda; \
-print("arch_flags:", torch._C._cuda_getArchFlags())'
+missing = {"sm_75", "sm_80", "sm_86", "sm_90", "sm_100", "sm_120"} - set(torch._C._cuda_getArchFlags().split()); \
+assert not missing, missing'
 
 LABEL org.opencontainers.image.source="https://github.com/Lumina55-AI/noctnode-pytorch"
